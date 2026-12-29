@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة redis_cli للغة APL
 
 مكتبة redis_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redis_cli`.
